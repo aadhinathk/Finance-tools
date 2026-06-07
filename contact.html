@@ -1,0 +1,21 @@
+<main class="container mx-auto px-6 py-12 max-w-2xl">
+    <h1 class="text-4xl font-bold mb-6">Contact Us</h1>
+    <p class="text-gray-600 mb-8">Have a question or feedback regarding our tools? Reach out to us at <a href="mailto:support@finguide.com" class="text-accent">support@finguide.com</a> or use the form below.</p>
+    
+    <form action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
+        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+        <div>
+            <label class="block text-sm font-medium mb-1">Name</label>
+            <input type="text" name="name" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-accent outline-none">
+        </div>
+        <div>
+            <label class="block text-sm font-medium mb-1">Email</label>
+            <input type="email" name="email" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-accent outline-none">
+        </div>
+        <div>
+            <label class="block text-sm font-medium mb-1">Message</label>
+            <textarea name="message" rows="5" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-accent outline-none"></textarea>
+        </div>
+        <button type="submit" class="bg-dark text-white px-6 py-3 rounded-lg hover:bg-gray-800 transition">Send Message</button>
+    </form>
+</main>
